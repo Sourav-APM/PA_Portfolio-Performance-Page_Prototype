@@ -1,1 +1,1891 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Per Annum P2P Portfolio Performance"><title>Per Annum | P2P Portfolio Performance</title><style>:root{--green:#123d2b;--green2:#0b2d20;--lime:#d9ff5b;--bg:#f7f7f2;--soft:#f1f7f3;--white:#fff;--ink:#151917;--muted:#66716b;--line:#dfe5e1;--red:#b64040;--amber:#b47b16;--shadow:0 10px 30px rgba(18,61,43,.07);--radius:18px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.45;overflow-x:hidden}button,a{font:inherit}button{cursor:pointer}.topbar{background:var(--green2);color:#fff;text-align:center;font-size:11px;padding:8px 16px}.nav{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:24px;padding:0 max(20px,calc((100% - 1240px)/2));position:sticky;top:0;z-index:50}.brand{font-weight:850;font-size:23px;color:var(--green);text-decoration:none;white-space:nowrap}.navlinks{display:flex;align-items:center;justify-content:center;gap:24px;flex:1}.navlinks a{font-size:12px;color:#35403a;text-decoration:none}.nav-actions{display:flex;gap:8px;white-space:nowrap}.btn{border:0;border-radius:999px;padding:11px 17px;font-size:12px;font-weight:800}.btn-outline{background:#fff;border:1px solid var(--green);color:var(--green)}.btn-primary{background:var(--green);color:#fff}.hero{background:var(--green);color:#fff;padding:70px 20px 110px}.hero-inner{max-width:1240px;margin:auto}.eyebrow{font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}.hero h1{font-size:clamp(38px,5.2vw,66px);line-height:.98;letter-spacing:-2.8px;max-width:780px;margin:15px 0 18px}.hero p{max-width:720px;color:rgba(255,255,255,.76);font-size:16px;margin:0}.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);border-radius:999px;padding:7px 10px;color:rgba(255,255,255,.84);font-size:10px}.intro-wrap{max-width:1240px;margin:-54px auto 0;padding:0 20px;position:relative;z-index:2}.intro{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:26px}.intro-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:24px;align-items:stretch}.intro h2{font-size:24px;line-height:1.1;color:var(--green);margin:5px 0 8px}.intro p{font-size:12px;color:var(--muted);margin:0;max-width:760px}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:19px}.step{background:var(--soft);border-radius:12px;padding:13px;min-width:0}.step-num{width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:10px;font-weight:850;margin-bottom:8px}.step b{display:block;color:var(--green);font-size:11px}.step small{display:block;color:var(--muted);font-size:9px;line-height:1.45;margin-top:3px}.intro-side{background:var(--green);border-radius:14px;color:#fff;padding:21px;display:flex;flex-direction:column;justify-content:center;min-width:0}.intro-side strong{color:var(--lime);font-size:13px}.intro-side p{color:rgba(255,255,255,.72);font-size:11px;margin-top:7px}.kpis{max-width:1240px;margin:18px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;min-width:0;box-shadow:var(--shadow)}.kpi-label{font-size:10px;color:var(--muted);font-weight:750}.kpi-value{font-size:27px;font-weight:850;color:var(--green);margin:5px 0 2px}.kpi-sub{font-size:9px;color:var(--muted);line-height:1.45}.data-note{max-width:1240px;margin:10px auto 0;padding:0 20px;font-size:9px;color:#7b837f}.main{max-width:1240px;margin:58px auto 70px;padding:0 20px}.section{scroll-margin-top:95px;margin-bottom:66px}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:18px}.section-head h2{font-size:28px;line-height:1.05;color:var(--green);letter-spacing:-.8px;margin:0 0 5px}.section-head p{font-size:12px;color:var(--muted);max-width:720px;margin:0}.asof{font-size:10px;color:var(--muted);white-space:nowrap}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}.tabs{background:#fff;border:1px solid var(--line);padding:4px;border-radius:999px;display:flex;gap:2px;flex-wrap:nowrap;overflow:auto}.tab{border:0;background:transparent;color:var(--muted);padding:8px 12px;border-radius:999px;font-size:10px;font-weight:800;white-space:nowrap}.tab.active{background:var(--green);color:#fff}.performance-card{padding:24px}.metric-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.metric-number{font-size:34px;font-weight:850;color:var(--green);line-height:1}.metric-caption{font-size:10px;color:var(--muted);margin-top:4px}.chart-wrap{margin-top:19px;position:relative;padding-left:36px}.y-labels{position:absolute;left:0;top:0;bottom:26px;width:31px;display:flex;flex-direction:column;justify-content:space-between;text-align:right;color:#8a938e;font-size:8px}.line-chart{height:260px;border-left:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;overflow:hidden}.line-chart:before{content:"";position:absolute;inset:25% 0 auto;border-top:1px dashed #e7ece9;box-shadow:0 52px 0 #e7ece9,0 104px 0 #e7ece9,0 156px 0 #e7ece9}.line-chart svg{width:100%;height:100%;display:block}.x-labels{display:grid;grid-template-columns:repeat(12,1fr);font-size:8px;color:#89928d;text-align:center;padding-top:7px;gap:2px}.chart-helper{display:flex;gap:8px;align-items:center;margin-top:13px;background:var(--soft);border-radius:10px;padding:9px 11px;color:var(--muted);font-size:9px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;flex:0 0 auto}.performance-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(330px,.82fr);gap:16px;margin-top:16px}.table-card{overflow:hidden}.table-scroll{width:100%;overflow:visible}.table{width:100%;border-collapse:collapse;table-layout:fixed;min-width:0}.table th{background:#f5f7f5;color:#69736e;font-size:9px;text-align:left;text-transform:uppercase;letter-spacing:.02em;padding:12px 13px;white-space:normal}.table td{padding:12px 13px;border-top:1px solid var(--line);font-size:11px;white-space:normal;overflow-wrap:anywhere;word-break:normal;vertical-align:middle}.table td strong{color:var(--green)}.table-foot{padding:10px 13px;background:var(--soft);font-size:9px;color:var(--muted)}.outcomes{padding:22px}.outcomes h3,.card-title{color:var(--green);font-size:15px;margin:0}.outcomes-sub{font-size:9px;color:var(--muted);margin:3px 0 0}.bar-chart{height:215px;margin-top:15px;display:flex;align-items:flex-end;gap:9px;border-bottom:1px solid var(--line);padding:0 6px}.bar-col{height:100%;flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px;min-width:0}.bar-val{font-size:9px;color:var(--green);font-weight:850}.bar{width:min(54px,100%);background:var(--green);border-radius:6px 6px 0 0}.bar-label{font-size:8px;color:var(--muted);height:28px;text-align:center;line-height:1.2}.legend-chip{display:inline-flex;background:#f6f8f6;border-radius:999px;padding:5px 8px;font-size:8px;color:var(--muted);margin-top:11px}.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.health-card{padding:23px}.mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:21px}.mini{background:var(--soft);border-radius:11px;padding:12px;min-width:0}.mini span{display:block;color:var(--muted);font-size:9px}.mini b{display:block;color:var(--green);font-size:18px;margin-top:3px}.stack{height:38px;display:flex;overflow:hidden;border-radius:8px;margin:15px 0 11px}.stack div{height:100%}.current{width:89%;background:#4b8b68}.d1{width:4%;background:#a8c6b2}.d2{width:2%;background:#e6c477}.d3{width:1%;background:#d89169}.d4{width:4%;background:#c45151}.age-legend{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.age-legend span{font-size:8px;color:var(--muted);line-height:1.3}.swatch{display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:3px}.info-box{background:var(--soft);border-radius:10px;padding:11px 12px;color:var(--muted);font-size:9px;margin-top:14px}.risk-layout{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:16px}.risk-card{padding:23px}.risk-intro{background:var(--soft);border-radius:10px;padding:11px 12px;font-size:9px;color:var(--muted);margin:0 0 16px}.risk-row{margin-bottom:18px}.risk-label{display:flex;justify-content:space-between;gap:10px;font-size:10px;margin-bottom:6px}.risk-label b{color:var(--green)}.track{height:8px;background:#e9eeeb;border-radius:99px;overflow:hidden}.fill{height:100%;background:var(--green);border-radius:99px}.risk-table .table{min-width:0}.performance-grid .table th:nth-child(1),.performance-grid .table td:nth-child(1){width:25%}.performance-grid .table th:nth-child(2),.performance-grid .table td:nth-child(2){width:27%}.performance-grid .table th:nth-child(3),.performance-grid .table td:nth-child(3){width:24%}.performance-grid .table th:nth-child(4),.performance-grid .table td:nth-child(4){width:24%}.health-card + .table-card .table th:nth-child(1),.health-card + .table-card .table td:nth-child(1){width:31%}.health-card + .table-card .table th:nth-child(2),.health-card + .table-card .table td:nth-child(2){width:34%}.health-card + .table-card .table th:nth-child(3),.health-card + .table-card .table td:nth-child(3){width:35%}.risk-table .table th:nth-child(1),.risk-table .table td:nth-child(1){width:22%}.risk-table .table th:nth-child(2),.risk-table .table td:nth-child(2){width:27%}.risk-table .table th:nth-child(3),.risk-table .table td:nth-child(3){width:25%}.risk-table .table th:nth-child(4),.risk-table .table td:nth-child(4){width:26%}.composition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.comp{padding:22px}.comp-row{margin:15px 0}.comp-row:first-of-type{margin-top:17px}.comp-head{display:flex;justify-content:space-between;font-size:10px;margin-bottom:6px}.comp-head b{color:var(--green)}.progress{height:7px;background:#e9eeeb;border-radius:99px;overflow:hidden}.progress div{height:100%;background:var(--green);border-radius:99px}.loss-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.loss-card{padding:23px}.loss-number{font-size:34px;font-weight:850;color:var(--green);margin:5px 0 15px}.recovery-track{height:11px;background:#e9eeeb;border-radius:99px;overflow:hidden}.recovery-fill{height:100%;width:76%;background:var(--green)}.recovery-labels{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:9px;margin-top:6px}.method{background:var(--green);border-radius:var(--radius);padding:32px;color:#fff}.method h2{font-size:28px;margin:0 0 6px}.method>p{font-size:11px;color:rgba(255,255,255,.68);max-width:760px;margin:0}.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}.method-item{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);border-radius:12px;padding:15px;min-width:0}.method-item h4{font-size:11px;color:var(--lime);margin:0 0 5px}.method-item p{font-size:9px;color:rgba(255,255,255,.68);margin:0}.download{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:14px}.download h4{color:var(--green);font-size:13px;margin:0 0 3px}.download p{font-size:10px;color:var(--muted);margin:0}.faq{display:grid;gap:7px}.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.faq-q{width:100%;background:#fff;border:0;padding:15px 17px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--green);font-size:11px;font-weight:800}.faq-q span{font-size:17px;line-height:1;transition:.2s}.faq-a{display:none;padding:0 17px 16px;color:var(--muted);font-size:10px}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span{transform:rotate(45deg)}.reg{background:#fffdf4;border:1px solid #eee5c9;border-radius:var(--radius);padding:24px}.reg h3{font-size:15px;color:var(--green);margin:0 0 7px}.reg p,.reg li{font-size:9px;color:#64675f;line-height:1.65}.reg ul{padding-left:17px;margin-bottom:0}.footer{background:var(--green2);color:#fff;padding:42px 20px}.footer-inner{max-width:1240px;margin:auto;display:flex;justify-content:space-between;gap:40px}.footer .brand{color:#fff}.footer p,.footer a{color:rgba(255,255,255,.52);font-size:9px;text-decoration:none}.footer-links{display:flex;gap:45px}.footer-links h4{font-size:10px;margin:0 0 8px}.footer-links a{display:block;margin-bottom:6px}.mobile-menu{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px}.mobile-menu span{display:block;width:18px;height:2px;background:var(--green);margin:3px}@media(max-width:720px){.table{font-size:9px;table-layout:fixed}.table th{font-size:7.5px;padding:9px 7px;line-height:1.25}.table td{font-size:9px;padding:9px 7px;line-height:1.3}.table-foot{font-size:8px;line-height:1.45}.performance-grid .table th:nth-child(1),.performance-grid .table td:nth-child(1){width:23%}.performance-grid .table th:nth-child(2),.performance-grid .table td:nth-child(2){width:28%}.performance-grid .table th:nth-child(3),.performance-grid .table td:nth-child(3){width:24%}.performance-grid .table th:nth-child(4),.performance-grid .table td:nth-child(4){width:25%}.health-card + .table-card .table th:nth-child(1),.health-card + .table-card .table td:nth-child(1){width:31%}.health-card + .table-card .table th:nth-child(2),.health-card + .table-card .table td:nth-child(2){width:34%}.health-card + .table-card .table th:nth-child(3),.health-card + .table-card .table td:nth-child(3){width:35%}.risk-table .table th:nth-child(1),.risk-table .table td:nth-child(1){width:20%}.risk-table .table th:nth-child(2),.risk-table .table td:nth-child(2){width:27%}.risk-table .table th:nth-child(3),.risk-table .table td:nth-child(3){width:25%}.risk-table .table th:nth-child(4),.risk-table .table td:nth-child(4){width:28%}}@media(max-width:1100px){.navlinks{display:none}.mobile-menu{display:block}.nav{justify-content:space-between}.intro-grid{grid-template-columns:1fr}.intro-side{min-height:130px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.performance-grid,.risk-layout{grid-template-columns:1fr}.composition-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:720px){.topbar{font-size:9px}.nav{height:64px;padding:0 14px}.brand{font-size:20px}.nav-actions .btn-outline{display:none}.nav-actions .btn-primary{padding:9px 12px}.hero{padding:50px 16px 85px}.hero h1{font-size:42px;letter-spacing:-2px}.hero p{font-size:13px}.intro-wrap{padding:0 14px;margin-top:-43px}.intro{padding:19px}.steps{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 14px}.kpi{padding:14px}.kpi-value{font-size:23px}.main{padding:0 14px;margin-top:42px}.section{margin-bottom:52px}.section-head{align-items:flex-start;flex-direction:column;gap:12px}.section-head h2{font-size:24px}.tabs{width:100%;max-width:100%}.performance-card{padding:17px}.metric-top{display:block}.chart-wrap{padding-left:31px}.line-chart{height:220px}.x-labels{font-size:7px}.performance-grid,.two-col,.loss-grid,.composition-grid,.method-grid{grid-template-columns:1fr}.mini-grid{grid-template-columns:1fr 1fr}.age-legend{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.bar-chart{gap:5px;height:200px}.bar-label{font-size:7px}.bar-val{font-size:8px}.download{align-items:flex-start;flex-direction:column}.download .btn{width:100%;text-align:center}.footer-inner{flex-direction:column}.footer-links{gap:25px;flex-wrap:wrap}}@media(max-width:430px){.hero h1{font-size:36px}.hero-meta{display:grid;grid-template-columns:1fr 1fr}.pill{font-size:8px}.steps{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}.mini-grid{grid-template-columns:1fr}.section-head h2{font-size:22px}.metric-number{font-size:29px}.line-chart{height:190px}.x-labels{font-size:6px}.footer-links{display:grid;grid-template-columns:1fr 1fr}.topbar{padding:7px 10px}}</style></head><body><div class="topbar">P2P lending involves risk. Returns and principal are not guaranteed. Past performance is not indicative of future results.</div><header class="nav"><a class="brand" href="#">Per Annum</a><nav class="navlinks"><a href="#performance">Performance</a><a href="#health">Portfolio health</a><a href="#risk">Risk</a><a href="#composition">Portfolio mix</a><a href="#loss">Loss & recovery</a><a href="#method">Methodology</a></nav><div class="nav-actions"><button class="btn btn-outline">Login</button><button class="btn btn-primary">Explore P2P</button></div><button class="mobile-menu" aria-label="Open menu"><span></span><span></span><span></span></button></header><section class="hero"><div class="hero-inner"><div class="eyebrow">P2P Portfolio Performance</div><h1>See how the P2P Lending portfolio is performing.</h1><p>A clear view of historical returns, current loan repayment, risk, losses, recoveries and portfolio diversification.</p><div class="hero-meta"><span class="pill">Data as of 31 August 2026</span><span class="pill">Updated monthly</span><span class="pill">Historical performance only</span></div></div></section><section class="intro-wrap"><div class="intro"><div class="intro-grid"><div><div class="eyebrow" style="color:var(--green)">P2P LENDING MECHANISM</div><h2>How P2P lending works</h2><p>P2P Lending transactions are facilitated through Trustee Backed Escrow Accounts.</p><div class="steps"><div class="step"><div class="step-num">1</div><b>Transfers Money</b><small>Lender deposits funds in the escrow account.</small></div><div class="step"><div class="step-num">2</div><b>Loans Disbursed</b><small>Funds are disbursed to approved borrowers.</small></div><div class="step"><div class="step-num">3</div><b>Repayment to Escrow</b><small>Loan repayments are transferred to the escrow account.</small></div><div class="step"><div class="step-num">4</div><b>Funds Released to Lenders</b><small>Loan repayments are settled directly to the lender’s bank account.</small></div></div><div class="info-box" style="margin-top:15px">Repayments received through the escrow account are settled directly to the lender’s bank account.</div></div><div class="intro-side"><strong>Simple flow</strong><p>Lender → Escrow Account → Approved Borrowers → Escrow Account → Lender’s bank account</p></div></div></div></section><section class="kpis"><div class="kpi"><div class="kpi-label">Average realized return</div><div class="kpi-value">14.37%</div><div class="kpi-sub">Completed portfolios | Last 12 months</div></div><div class="kpi"><div class="kpi-label">GNPA</div><div class="kpi-value">2.14%</div><div class="kpi-sub">Principal in loans classified as NPA | 31 Aug 2026</div></div><div class="kpi"><div class="kpi-label">On-time repayment</div><div class="kpi-value">96.8%</div><div class="kpi-sub">Latest completed month</div></div><div class="kpi"><div class="kpi-label">Realized loss rate</div><div class="kpi-value">0.72%</div><div class="kpi-sub">Actual lender loss | Last 12 months</div></div><div class="kpi"><div class="kpi-label">Recovery rate</div><div class="kpi-value">76.0%</div><div class="kpi-sub">Defaulted principal recovered | Last 12 months</div></div></section><div class="data-note">Prototype uses illustrative data for UI demonstration. Production values must be connected to verified Per Annum portfolio data and the applicable reporting methodology.</div><main class="main"><section class="section" id="performance"><div class="section-head"><div><h2>Return performance</h2><p>How much return was actually earned on completed portfolios during the selected period.</p></div><div class="tabs" role="tablist"><button class="tab active" data-period="12m">Last 12 months</button><button class="tab" data-period="fy26">FY 2025-26</button><button class="tab" data-period="3fy">Last 3 financial years</button></div></div><div class="card performance-card"><div class="metric-top"><div><div class="metric-number" id="returnValue">14.37%</div><div class="metric-caption" id="returnCaption">Average realized return | Completed portfolios | Last 12 months</div></div><div class="asof">Historical performance</div></div><div class="chart-wrap"><div class="y-labels"><span>16%</span><span>14%</span><span>12%</span><span>10%</span><span>8%</span></div><div class="line-chart"><svg viewBox="0 0 1000 260" preserveAspectRatio="none" aria-label="Return performance chart"><path id="returnArea" d="M0 150 C80 142 90 148 170 141 S260 136 340 142 S430 125 510 132 S600 118 680 124 S770 105 850 113 S930 98 1000 106 L1000 260 L0 260 Z" fill="#123d2b" opacity=".08"></path><path id="returnLine" d="M0 150 C80 142 90 148 170 141 S260 136 340 142 S430 125 510 132 S600 118 680 124 S770 105 850 113 S930 98 1000 106" fill="none" stroke="#123d2b" stroke-width="4" stroke-linecap="round"></path></svg></div><div class="x-labels" id="returnMonths"><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span></div></div><div class="chart-helper"><span class="dot"></span><span>The line shows the average realized return for the period selected above. Values are historical and not a forecast.</span></div></div><div class="performance-grid"><div class="card table-card"><div class="table-scroll"><table class="table"><thead><tr><th>Financial year</th><th>Average realized return</th><th>Completed portfolios</th><th>Realized loss rate</th></tr></thead><tbody><tr><td>FY 2025-26</td><td><strong>14.37%</strong></td><td>28,410</td><td>0.72%</td></tr><tr><td>FY 2024-25</td><td><strong>13.92%</strong></td><td>22,840</td><td>0.68%</td></tr><tr><td>FY 2023-24</td><td><strong>13.41%</strong></td><td>16,210</td><td>0.61%</td></tr><tr><td>FY 2022-23</td><td><strong>13.18%</strong></td><td>12,940</td><td>0.59%</td></tr><tr><td>FY 2021-22</td><td><strong>12.86%</strong></td><td>8,730</td><td>0.54%</td></tr><tr><td>FY 2020-21</td><td><strong>12.51%</strong></td><td>5,980</td><td>0.49%</td></tr></tbody></table></div><div class="table-foot">Completed portfolios means portfolios that completed during the relevant financial year. Loss rate is shown separately from return so the two numbers are not confused.</div></div><div class="card outcomes"><h3>What returns did completed portfolios actually earn?</h3><div class="outcomes-sub">Last 12 months | % of completed portfolios in each realized return range</div><div class="bar-chart"><div class="bar-col"><div class="bar-val">0.7%</div><div class="bar" style="height:18px"></div><div class="bar-label">Below 0%</div></div><div class="bar-col"><div class="bar-val">2.8%</div><div class="bar" style="height:42px"></div><div class="bar-label">0% to 5%</div></div><div class="bar-col"><div class="bar-val">9.6%</div><div class="bar" style="height:76px"></div><div class="bar-label">5% to 10%</div></div><div class="bar-col"><div class="bar-val">21.4%</div><div class="bar" style="height:135px"></div><div class="bar-label">10% to 15%</div></div><div class="bar-col"><div class="bar-val">65.5%</div><div class="bar" style="height:190px"></div><div class="bar-label">15% and above</div></div></div><span class="legend-chip">Each bar = share of completed portfolios</span></div></div></section><section class="section" id="health"><div class="section-head"><div><h2>Current portfolio health</h2><p>What is happening with the money currently lent, including on-time repayments and overdue loans.</p></div><div class="asof">As of 31 August 2026</div></div><div class="two-col"><div class="card health-card"><div class="mini-grid"><div class="mini"><span>Outstanding principal</span><b>₹812 Cr</b></div><div class="mini"><span>GNPA</span><b>2.14%</b></div><div class="mini"><span>On-time repayment</span><b>96.8%</b></div></div><div class="card-title">Repayment status of the current portfolio</div><div class="stack"><div class="current"></div><div class="d1"></div><div class="d2"></div><div class="d3"></div><div class="d4"></div></div><div class="age-legend"><span><i class="swatch" style="background:#4b8b68"></i>Current 89%</span><span><i class="swatch" style="background:#a8c6b2"></i>1 to 30 DPD 4%</span><span><i class="swatch" style="background:#e6c477"></i>31 to 60 DPD 2%</span><span><i class="swatch" style="background:#d89169"></i>61 to 90 DPD 1%</span><span><i class="swatch" style="background:#c45151"></i>90+ DPD 4%</span></div><div class="info-box"><b>DPD means Days Past Due.</b> It tells you how long a scheduled repayment has remained unpaid.</div></div><div class="card table-card"><div class="table-scroll"><table class="table"><thead><tr><th>Repayment status</th><th>Principal outstanding</th><th>% of ₹812 Cr current portfolio</th></tr></thead><tbody><tr><td><strong>Current, no delay</strong></td><td>₹722.68 Cr</td><td>89.0%</td></tr><tr><td>1 to 30 DPD</td><td>₹32.48 Cr</td><td>4.0%</td></tr><tr><td>31 to 60 DPD</td><td>₹16.24 Cr</td><td>2.0%</td></tr><tr><td>61 to 90 DPD</td><td>₹8.12 Cr</td><td>1.0%</td></tr><tr><td style="color:var(--red)"><strong>90+ DPD</strong></td><td style="color:var(--red)"><strong>₹32.48 Cr</strong></td><td style="color:var(--red)"><strong>4.0%</strong></td></tr></tbody></table></div><div class="table-foot">The percentage column is calculated as principal outstanding in the bucket divided by the ₹812 Cr total current portfolio.</div></div></div></section><section class="section" id="risk"><div class="section-head"><div><h2>Risk distribution</h2><p>See how the current ₹812 Cr portfolio is distributed across risk levels, along with the annual interest rate and GNPA for each level.</p></div></div><div class="risk-layout"><div class="card risk-card"><div class="risk-intro"><b>Share of current ₹812 Cr portfolio</b> means the percentage of the total outstanding principal currently in that risk level.</div><div class="card-title">Current portfolio by risk level</div><div class="risk-row"><div class="risk-label"><span>Lower risk</span><b>38% | ₹308.56 Cr</b></div><div class="track"><div class="fill" style="width:38%"></div></div></div><div class="risk-row"><div class="risk-label"><span>Moderate risk</span><b>43% | ₹349.16 Cr</b></div><div class="track"><div class="fill" style="width:43%"></div></div></div><div class="risk-row"><div class="risk-label"><span>Higher risk</span><b>16% | ₹129.92 Cr</b></div><div class="track"><div class="fill" style="width:16%"></div></div></div><div class="risk-row"><div class="risk-label"><span>Very high risk</span><b>3% | ₹24.36 Cr</b></div><div class="track"><div class="fill" style="width:3%"></div></div></div></div><div class="card table-card risk-table"><div class="table-scroll"><table class="table"><thead><tr><th>Risk level</th><th>Share of ₹812 Cr portfolio</th><th>Annual interest rate (APR)</th><th>GNPA within risk level</th></tr></thead><tbody><tr><td><strong>Lower risk</strong></td><td>38% | ₹308.56 Cr</td><td>11.8%</td><td>0.7%</td></tr><tr><td><strong>Moderate risk</strong></td><td>43% | ₹349.16 Cr</td><td>14.3%</td><td>1.5%</td></tr><tr><td><strong>Higher risk</strong></td><td>16% | ₹129.92 Cr</td><td>17.2%</td><td>4.8%</td></tr><tr><td><strong>Very high risk</strong></td><td>3% | ₹24.36 Cr</td><td>19.1%</td><td>7.1%</td></tr></tbody></table></div><div class="table-foot"><b>APR</b> is the annual percentage rate applicable to the lending arrangement. <b>GNPA</b> is shown as a portfolio-health measure and is not the same as final realized loss.</div></div></div></section><section class="section" id="composition"><div class="section-head"><div><h2>Portfolio mix</h2><p>Where the current ₹812 Cr portfolio is deployed, by loan purpose and loan tenure.</p></div><div class="asof">As of 31 August 2026</div></div><div class="composition-grid"><div class="card comp"><div class="card-title">Loan purpose</div><div class="comp-row"><div class="comp-head"><span>Personal needs</span><b>42% | ₹341.04 Cr</b></div><div class="progress"><div style="width:42%"></div></div></div><div class="comp-row"><div class="comp-head"><span>Business</span><b>31% | ₹251.72 Cr</b></div><div class="progress"><div style="width:31%"></div></div></div><div class="comp-row"><div class="comp-head"><span>Education</span><b>12% | ₹97.44 Cr</b></div><div class="progress"><div style="width:12%"></div></div></div><div class="comp-row"><div class="comp-head"><span>Medical</span><b>8% | ₹64.96 Cr</b></div><div class="progress"><div style="width:8%"></div></div></div><div class="comp-row"><div class="comp-head"><span>Other purposes</span><b>7% | ₹56.84 Cr</b></div><div class="progress"><div style="width:7%"></div></div></div></div><div class="card comp"><div class="card-title">Loan tenure</div><div class="comp-row"><div class="comp-head"><span>Up to 3 months</span><b>21% | ₹170.52 Cr</b></div><div class="progress"><div style="width:21%"></div></div></div><div class="comp-row"><div class="comp-head"><span>3 to 6 months</span><b>37% | ₹300.44 Cr</b></div><div class="progress"><div style="width:37%"></div></div></div><div class="comp-row"><div class="comp-head"><span>6 to 9 months</span><b>42% | ₹341.04 Cr</b></div><div class="progress"><div style="width:42%"></div></div></div><div class="info-box">Tenure buckets cover the complete current portfolio: 21% + 37% + 42% = 100%.</div></div><div class="card comp"><div class="card-title">Diversification</div><div class="mini-grid" style="grid-template-columns:1fr;margin-top:17px;margin-bottom:0"><div class="mini"><span>Active borrowers</span><b>1.86 lakh+</b></div><div class="mini"><span>Average exposure per borrower</span><b>₹43.7K</b></div><div class="mini"><span>Largest single borrower exposure</span><b>0.04% | ₹32.48 lakh</b></div></div><div class="info-box"><b>Largest single borrower exposure</b> means the share of the total ₹812 Cr current portfolio linked to the borrower with the highest exposure.</div></div></div></section><section class="section" id="loss"><div class="section-head"><div><h2>Loss and recovery</h2><p>GNPA tells you about loans classified as non-performing. This section shows what was ultimately lost and what was recovered.</p></div></div><div class="loss-grid"><div class="card loss-card"><div class="muted">Realized lender loss | Last 12 months</div><div class="loss-number">₹5.84 Cr</div><div class="mini-grid" style="margin-bottom:0"><div class="mini"><span>Principal loss</span><b>₹4.72 Cr</b></div><div class="mini"><span>Interest loss</span><b>₹1.12 Cr</b></div><div class="mini"><span>Total loss</span><b>₹5.84 Cr</b></div></div><div class="info-box">Realized loss is shown separately from GNPA because a loan classified as NPA may still recover money later.</div></div><div class="card loss-card"><div class="muted">Recovery of defaulted principal | Last 12 months</div><div class="loss-number">76.0%</div><div class="recovery-track"><div class="recovery-fill"></div></div><div class="recovery-labels"><span>Recovered ₹18.6 Cr</span><span>Outstanding ₹5.9 Cr</span></div><div class="info-box">Recovery rate = recovered defaulted principal ÷ relevant defaulted principal base.</div></div></div></section><section class="section" id="method"><div class="method"><h2>How to read the numbers</h2><p>We use standard financial terms where they are useful, and explain them in plain English so users can understand exactly what each metric means.</p><div class="method-grid"><div class="method-item"><h4>Realized return</h4><p>Historical return earned on completed portfolios during the stated period. It is not a future-return promise.</p></div><div class="method-item"><h4>APR</h4><p>Annual Percentage Rate. It describes the annualized rate applicable to the lending arrangement.</p></div><div class="method-item"><h4>GNPA</h4><p>Gross Non-Performing Assets. It measures the principal outstanding in loans classified as non-performing under the applicable methodology.</p></div><div class="method-item"><h4>DPD</h4><p>Days Past Due. It tells you how many days a scheduled repayment has remained unpaid.</p></div><div class="method-item"><h4>Realized loss</h4><p>The amount ultimately borne as a loss by lenders after the applicable recovery process.</p></div><div class="method-item"><h4>Recovery rate</h4><p>The percentage of the relevant defaulted principal that has been recovered.</p></div></div></div><div class="download"><div><h4>Need the detailed financial-year numbers?</h4><p>View the Per Annum P2P factsheets for each financial year.</p></div><a class="btn btn-primary" href="https://www.perannum.money/edge/factSheets">View all factsheets ↗</a></div></section><section class="section"><div class="section-head"><div><h2>Understanding P2P performance</h2><p>Short answers to the questions users are most likely to have while reading this page.</p></div></div><div class="faq"><div class="faq-item"><button class="faq-q">Does 90+ DPD mean the lender has already lost the money?<span>+</span></button><div class="faq-a">No. 90+ DPD means the repayment has remained overdue for more than 90 days and the loan meets the applicable non-performing classification. Recovery can still happen. That is why GNPA and realized loss are shown separately.</div></div><div class="faq-item"><button class="faq-q">What is the difference between APR and realized return?<span>+</span></button><div class="faq-a">APR describes the annualized rate applicable to the lending arrangement. Realized return describes historical performance from completed portfolios and can reflect actual repayment behavior, delays and losses. They should not be treated as the same metric.</div></div><div class="faq-item"><button class="faq-q">What does the percentage beside a portfolio category mean?<span>+</span></button><div class="faq-a">Unless stated otherwise, it is the share of the total current ₹812 Cr outstanding principal represented by that category. The page states the base amount wherever a percentage could otherwise be ambiguous.</div></div><div class="faq-item"><button class="faq-q">How often is this page updated?<span>+</span></button><div class="faq-a">The intended production cadence is monthly. Each important metric should carry a clear as-of date so users know exactly when the number was measured.</div></div><div class="faq-item"><button class="faq-q">Can I lose money in P2P lending?<span>+</span></button><div class="faq-a">Yes. P2P lending involves borrower repayment risk. A borrower may delay or fail to repay, which can reduce the amount ultimately received by the lender.</div></div><div class="faq-item"><button class="faq-q">Where can I find detailed historical factsheets?<span>+</span></button><div class="faq-a">The financial-year factsheets are available on the Per Annum factsheets page linked above. They provide the detailed historical disclosures for the relevant periods.</div></div></div></section><section class="section"><div class="reg"><h3>Regulatory and risk disclosure</h3><p>P2P lending involves risk. The Reserve Bank of India does not guarantee returns or the principal amount invested on a P2P platform. Past performance is not indicative of future results.</p><ul><li>P2P Edge is a Per Annum brand and a product associated with Lendbox.</li><li>Lendbox is operated by Transactree Technologies Private Limited, an RBI-registered NBFC-P2P.</li><li>Lenders bear borrower credit risk. Repayment is not guaranteed by Per Annum or RBI.</li><li>Historical performance figures are shown for transparency and should not be interpreted as assured returns.</li><li>All figures are subject to the stated methodology, verified portfolio data and the as-of date shown.</li></ul></div></section></main><footer class="footer"><div class="footer-inner"><div><div class="brand">Per Annum</div><p>Transparent access to alternative and fixed-income investments.</p></div><div class="footer-links"><div><h4>Explore</h4><a href="#performance">Portfolio Performance</a><a href="https://www.perannum.money/edge">P2P Edge</a><a href="https://www.perannum.money/edge/factSheets">Factsheets</a></div><div><h4>Legal</h4><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Risk disclosure</a></div><div><h4>Support</h4><a href="#">Contact</a><a href="#">Help centre</a></div></div></div></footer><script>const views={"12m":{value:"14.37%",caption:"Average realized return | Completed portfolios | Last 12 months",months:["Sep","Oct","Nov","Dec","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug"],line:"M0 150 C80 142 90 148 170 141 S260 136 340 142 S430 125 510 132 S600 118 680 124 S770 105 850 113 S930 98 1000 106"},"fy26":{value:"14.37%",caption:"Average realized return | Completed portfolios | FY 2025-26",months:["Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar"],line:"M0 158 C75 151 90 154 165 148 S250 144 330 137 S415 142 495 130 S580 134 660 122 S745 127 825 116 S920 112 1000 105"},"3fy":{value:"13.90%",caption:"Average realized return | Completed portfolios | Last 3 financial years",months:["FY 23-24","FY 23-24","FY 24-25","FY 24-25","FY 25-26","FY 25-26","FY 25-26","FY 25-26","FY 25-26","FY 25-26","FY 25-26","FY 25-26"],line:"M0 182 C85 177 145 174 230 168 S365 160 455 154 S590 147 680 137 S820 125 1000 108"}};function updateView(key){const d=views[key];document.getElementById("returnValue").textContent=d.value;document.getElementById("returnCaption").textContent=d.caption;document.getElementById("returnLine").setAttribute("d",d.line);document.getElementById("returnArea").setAttribute("d",d.line+" L1000 260 L0 260 Z");document.getElementById("returnMonths").innerHTML=d.months.map(m=>`<span>${m}</span>`).join("");}document.querySelectorAll(".tab").forEach(tab=>tab.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));tab.classList.add("active");updateView(tab.dataset.period);}));document.querySelectorAll(".faq-q").forEach(q=>q.addEventListener("click",()=>{const item=q.parentElement;document.querySelectorAll(".faq-item").forEach(x=>{if(x!==item)x.classList.remove("open")});item.classList.toggle("open");}));const menu=document.querySelector(".mobile-menu");menu.addEventListener("click",()=>{const links=document.querySelector(".navlinks");const visible=links.style.display==="flex";links.style.display=visible?"none":"flex";if(!visible){links.style.position="absolute";links.style.left="12px";links.style.right="12px";links.style.top="68px";links.style.background="#fff";links.style.padding="14px";links.style.border="1px solid var(--line)";links.style.borderRadius="14px";links.style.flexDirection="column";links.style.alignItems="flex-start";links.style.boxShadow="var(--shadow)";}});</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Per Annum P2P Portfolio Performance" />
+  <title>Per Annum | P2P Portfolio Performance</title>
+  <style>
+    :root {
+      --green: #123d2b;
+      --green2: #0b2d20;
+      --lime: #d9ff5b;
+      --mint: #e8f5ee;
+      --bg: #f7f7f2;
+      --soft: #f1f7f3;
+      --white: #ffffff;
+      --ink: #151917;
+      --muted: #5d6862;
+      --line: #dfe5e1;
+      --red: #b64040;
+      --amber: #b47b16;
+      --teal: #1c6b52;
+      --shadow: 0 8px 24px rgba(18, 61, 43, 0.06);
+      --radius: 16px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.48;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    button, a, select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--green2);
+      color: #ffffff;
+      text-align: center;
+      font-size: 11px;
+      padding: 7px 14px;
+    }
+
+    /* Sticky Header */
+    .nav {
+      min-height: 64px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 6px max(16px, calc((100% - 1240px) / 2));
+      position: sticky;
+      top: 0;
+      z-index: 60;
+    }
+
+    .brand {
+      font-weight: 850;
+      font-size: 21px;
+      color: var(--green);
+      text-decoration: none;
+      white-space: nowrap;
+      letter-spacing: -0.4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--lime);
+      border: 2px solid var(--green);
+      display: inline-block;
+    }
+
+    .navlinks {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .navlinks a {
+      font-size: 12px;
+      font-weight: 600;
+      color: #35403a;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .navlinks a:hover {
+      color: var(--green);
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      border: 1px solid var(--green);
+      color: var(--green);
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: #ffffff;
+    }
+
+    .btn-lime {
+      background: var(--lime);
+      color: var(--green2);
+    }
+
+    .mobile-menu {
+      display: none;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 7px;
+      flex-shrink: 0;
+    }
+
+    .mobile-menu span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--green);
+      margin: 3px 0;
+    }
+
+    /* First Screen Hero + Till-Date Animated KPIs */
+    .first-screen {
+      background: linear-gradient(160deg, var(--green2) 0%, var(--green) 65%, var(--teal) 100%);
+      color: #ffffff;
+      padding: 24px max(16px, calc((100% - 1240px) / 2)) 28px;
+    }
+
+    .first-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow {
+      font-size: 10.5px;
+      font-weight: 850;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--lime);
+    }
+
+    .first-screen h1 {
+      font-size: clamp(28px, 3.6vw, 42px);
+      line-height: 1.06;
+      letter-spacing: -1.4px;
+      margin: 4px 0 6px;
+      max-width: 780px;
+    }
+
+    .hero-sub {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 13px;
+      margin: 0;
+      max-width: 740px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.09);
+      border-radius: 999px;
+      padding: 5px 11px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .kpi-card {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 750;
+      color: var(--muted);
+      line-height: 1.25;
+    }
+
+    .kpi-value {
+      font-size: clamp(19px, 1.7vw, 24px);
+      font-weight: 850;
+      color: var(--green);
+      margin: 5px 0 3px;
+      line-height: 1.1;
+    }
+
+    .kpi-sub {
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    /* Compact Page Container */
+    .main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px max(16px, calc((100% - 1240px) / 2)) 48px;
+    }
+
+    .sec {
+      margin-top: 26px;
+      scroll-margin-top: 76px;
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(20px, 2.2vw, 26px);
+      line-height: 1.12;
+      color: var(--green);
+      letter-spacing: -0.5px;
+      margin: 0 0 3px;
+    }
+
+    .sec-head p {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .period-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      background: var(--soft);
+      border: 1px solid var(--line);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+      min-width: 0;
+    }
+
+    .card-title {
+      color: var(--green);
+      font-size: 14.5px;
+      font-weight: 800;
+      margin: 0 0 3px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    .desc-foot {
+      background: var(--soft);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 12px;
+      line-height: 1.42;
+    }
+
+    .desc-foot strong {
+      color: var(--green);
+    }
+
+    .g2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .g2-wide {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: 14px;
+    }
+
+    .g3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .g4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    /* Mechanism Flow */
+    .mech-step {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 13px;
+      position: relative;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .mech-step:hover {
+      transform: translateY(-2px);
+      border-color: var(--green);
+    }
+
+    .step-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--green);
+      color: var(--lime);
+      font-size: 11px;
+      font-weight: 850;
+      display: grid;
+      place-items: center;
+      margin-bottom: 7px;
+    }
+
+    .mech-step b {
+      display: block;
+      color: var(--green);
+      font-size: 12.5px;
+      margin-bottom: 3px;
+    }
+
+    .mech-step small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.4;
+    }
+
+    .flow-banner {
+      margin-top: 12px;
+      background: var(--green);
+      color: #ffffff;
+      border-radius: 11px;
+      padding: 10px 14px;
+      font-size: 11.5px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .flow-banner .hl {
+      color: var(--lime);
+      font-weight: 800;
+    }
+
+    /* Tabs & Charts */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tabs {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      padding: 3px;
+      border-radius: 999px;
+      display: inline-flex;
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+
+    .tab {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .tab.active {
+      background: var(--green);
+      color: #ffffff;
+    }
+
+    .headline-stat {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .big-stat {
+      font-size: 28px;
+      font-weight: 850;
+      color: var(--green);
+      line-height: 1.05;
+    }
+
+    .svg-box {
+      width: 100%;
+      height: 215px;
+      background: #fcfdfb;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 8px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .legend i {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      display: inline-block;
+      margin-right: 5px;
+    }
+
+    /* Tables */
+    .tbl-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      min-width: 500px;
+    }
+
+    th {
+      background: var(--soft);
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+      text-align: left;
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    td {
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td.num, th.num {
+      text-align: right;
+    }
+
+    .th-sub {
+      display: block;
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    /* Bars */
+    .bar-row {
+      margin-bottom: 10px;
+    }
+
+    .bar-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .bar-head b {
+      color: var(--green);
+    }
+
+    .track {
+      height: 8px;
+      background: #e9eeeb;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      background: var(--green);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .fill.teal { background: var(--teal); }
+    .fill.amber { background: var(--amber); }
+    .fill.red { background: var(--red); }
+
+    .mini-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .mini-box {
+      background: var(--soft);
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .mini-box span {
+      display: block;
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .mini-box b {
+      display: block;
+      font-size: 16px;
+      font-weight: 850;
+      color: var(--green);
+      margin-top: 2px;
+    }
+
+    /* Factsheet CTA */
+    .fs-strip {
+      background: var(--green);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .fs-strip h3 {
+      margin: 0 0 3px;
+      font-size: 15px;
+      color: var(--lime);
+    }
+
+    .fs-strip p {
+      margin: 0;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 7px;
+    }
+
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: #ffffff;
+      border: 0;
+      padding: 12px 15px;
+      text-align: left;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 15px 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Disclaimer & Contact */
+    .disc-box {
+      background: #fffdf4;
+      border: 1px solid #eadcb4;
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-top: 14px;
+    }
+
+    .disc-box h3 {
+      margin: 0 0 6px;
+      font-size: 14.5px;
+      color: var(--green);
+    }
+
+    .disc-box p {
+      margin: 0 0 7px;
+      font-size: 11.5px;
+      color: #4f5752;
+      line-height: 1.55;
+    }
+
+    .disc-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .reach-box {
+      margin-top: 12px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 11px 15px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .reach-box a {
+      color: var(--green);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--green2);
+      color: #ffffff;
+      padding: 28px max(16px, calc((100% - 1240px) / 2));
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer .brand {
+      color: #ffffff;
+    }
+
+    .footer p, .footer a {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 11px;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .footer-cols {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .footer-cols h4 {
+      margin: 0 0 7px;
+      font-size: 11px;
+      color: var(--lime);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    @media (max-width: 1120px) {
+      .kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .navlinks {
+        display: none;
+      }
+      .mobile-menu {
+        display: block;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .g2, .g2-wide, .g3, .g4, .mini-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .nav-actions .btn-outline {
+        display: none;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .kpi-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Notice -->
+  <div class="topbar">
+    P2P lending involves risk. Returns and principal are not guaranteed. Past performance is not indicative of future results.
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="nav">
+    <a class="brand" href="#top"><span class="brand-dot"></span>Per Annum</a>
+
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#mechanism">P2P Mechanism</a>
+      <a href="#returns">Return Performance</a>
+      <a href="#fy-returns">FY Returns</a>
+      <a href="#health">Portfolio Health</a>
+      <a href="#disbursement">Disbursement &amp; Repayment</a>
+      <a href="#collection">Collection &amp; NPA</a>
+      <a href="#segments">Borrower Segments</a>
+      <a href="#risks">Risks &amp; FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="https://www.perannum.money/edge/factSheets" target="_blank" rel="noopener noreferrer">Factsheets</a>
+      <a class="btn btn-primary" href="#risks">Risk &amp; Support</a>
+    </div>
+
+    <button class="mobile-menu" type="button" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- FIRST SCREEN: Till-Date Metrics with Rapid Count-Up Animation on Load -->
+  <section id="top" class="first-screen">
+    <div class="first-inner">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">P2P Portfolio Performance</div>
+          <h1>Per Annum P2P Portfolio Till Date</h1>
+          <p class="hero-sub">
+            All-time P2P lending numbers up to 31 August 2026 in simple language, with standard terms explained clearly.
+          </p>
+        </div>
+        <div class="meta-pills">
+          <span class="pill">Till Date: Up to 31 August 2026</span>
+          <span class="pill">P2P Lending Only</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid" aria-label="Till-date P2P key metrics">
+        <div class="kpi-card">
+          <div class="kpi-label">Total Amount Disbursed</div>
+          <div class="kpi-value tabular" data-target="1290" data-prefix="&#8377;" data-suffix=" Cr" data-decimals="0">&#8377;0 Cr</div>
+          <div class="kpi-sub">Total loans funded till date (since inception to 31 Aug 2026)</div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">No. of Loans Disbursed</div>
+          <div class="kpi-value tabular" data-target="874500" data-prefix="" data-suffix="" data-decimals="0">0</div>
+          <div class="kpi-sub">Total individual loans funded till date (since inception to 31 Aug 2026)</div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">AUM</div>
+          <div class="kpi-value tabular" data-target="812" data-prefix="&#8377;" data-suffix=" Cr" data-decimals="0">&#8377;0 Cr</div>
+          <div class="kpi-sub">Active loan principal till date (as of 31 Aug 2026)</div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">Active Lenders</div>
+          <div class="kpi-value tabular" data-target="64200" data-prefix="" data-suffix="" data-decimals="0">0</div>
+          <div class="kpi-sub">Lenders with active P2P exposure till date (as of 31 Aug 2026)</div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">Average Net XIRR</div>
+          <div class="kpi-value tabular" data-target="14.37" data-prefix="" data-suffix="%" data-decimals="2">0.00%</div>
+          <div class="kpi-sub">Net yearly return rate (XIRR) after fees &amp; defaults (till date to 31 Aug 2026)</div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">Standing NPA</div>
+          <div class="kpi-value tabular" data-target="2.14" data-prefix="" data-suffix="%" data-decimals="2" style="color:var(--red);">0.00%</div>
+          <div class="kpi-sub">Gross NPA: loans 90+ DPD (90+ days late) on active AUM (as of 31 Aug 2026)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main">
+
+    <!-- 1. P2P LENDING MECHANISM -->
+    <section id="mechanism" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>P2P Lending Mechanism</h2>
+          <p>How money moves in Peer-to-Peer (P2P) lending through a trustee-backed escrow account.</p>
+        </div>
+        <span class="period-badge">Mechanism Overview</span>
+      </div>
+
+      <div class="card">
+        <div class="g4">
+          <div class="mech-step">
+            <div class="step-badge">1</div>
+            <b>Lender Deposits to Escrow</b>
+            <small>Lender transfers funds into the regulated trustee-backed escrow account.</small>
+          </div>
+          <div class="mech-step">
+            <div class="step-badge">2</div>
+            <b>Small Loans Disbursed</b>
+            <small>Approved borrowers receive loans split across small loan amounts.</small>
+          </div>
+          <div class="mech-step">
+            <div class="step-badge">3</div>
+            <b>Borrowers Repay to Escrow</b>
+            <small>Repayments from borrowers are collected into the escrow account.</small>
+          </div>
+          <div class="mech-step">
+            <div class="step-badge">4</div>
+            <b>Settlement to Lender Bank</b>
+            <small>Eligible repayments settle directly to the lender's bank account.</small>
+          </div>
+        </div>
+
+        <div class="flow-banner">
+          <span><span class="hl">Flow:</span> Lender -&gt; Escrow Account -&gt; Approved Borrowers -&gt; Escrow Account -&gt; Lender Bank Account</span>
+          <span class="hl">Returns are not guaranteed</span>
+        </div>
+
+        <div class="desc-foot">
+          <strong>In simple words:</strong> Money moves through a regulated escrow account and is spread across small loans. Repayments depend on borrowers paying on schedule, and returns are not fixed or guaranteed.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. RETURN PERFORMANCE (Last 12 months, FY 2025-26, Last 3 financial years) -->
+    <section id="returns" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Return Performance</h2>
+          <p>Yearly return rate (Net XIRR / APR) after platform fees and credit losses for the selected period.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Return performance period">
+          <button class="tab active" type="button" data-rperiod="12m">Last 12 months</button>
+          <button class="tab" type="button" data-rperiod="fy2526">FY 2025-26</button>
+          <button class="tab" type="button" data-rperiod="3fy">Last 3 financial years</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="headline-stat">
+          <div>
+            <div class="big-stat tabular" id="retVal">14.37%</div>
+            <div class="card-sub" id="retSub" style="margin:2px 0 0;">Average Net XIRR (yearly return after fees &amp; defaults) | Period: Last 12 months (Sep 2025 to Aug 2026)</div>
+          </div>
+          <span class="period-badge" id="retBadge">Period: Last 12 months (Sep 2025 to Aug 2026)</span>
+        </div>
+
+        <svg id="returnSvg" class="svg-box" viewBox="0 0 960 215" role="img" aria-label="Return performance chart"></svg>
+
+        <div class="legend">
+          <span><i style="background:#123d2b;"></i>Net Return (XIRR / APR % after fees &amp; defaults)</span>
+          <span><i style="background:#94a3b8;"></i>Gross Borrower Rate (before fees &amp; defaults)</span>
+        </div>
+
+        <div class="desc-foot" id="retFoot">
+          <strong>What this chart shows (Period: Last 12 months, Sep 2025 to Aug 2026):</strong> Monthly net return rate (XIRR %) after fees and credit losses, compared with the gross rate before fees and defaults. Past returns do not guarantee future results.
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FINANCIAL YEAR RETURNS (Table + Graph) -->
+    <section id="fy-returns" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Financial Year Returns (FY 2020-21 to FY 2026-27 YTD)</h2>
+          <p>Average realized return and Gross NPA (loans 90+ DPD) across financial years.</p>
+        </div>
+        <span class="period-badge">Period: FY 2020-21 to 31 Aug 2026 (YTD)</span>
+      </div>
+
+      <div class="g2-wide">
+        <div class="card">
+          <div class="card-title">Financial Year Return Table</div>
+          <div class="card-sub">FY 2026-27 YTD covers April 1, 2026 to August 31, 2026.</div>
+
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Financial Year<span class="th-sub">Apr to Mar period</span></th>
+                  <th class="num">Average Realized Return<span class="th-sub">Net XIRR % after fees/losses</span></th>
+                  <th class="num">Gross NPA (90+ DPD)<span class="th-sub">% loans 90+ days late</span></th>
+                  <th class="num">Disbursed in Period<span class="th-sub">Funded amount (&#8377; Cr)</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>FY 2020-21</strong></td>
+                  <td class="num tabular"><strong>12.51%</strong></td>
+                  <td class="num tabular">2.62%</td>
+                  <td class="num tabular">&#8377;48 Cr</td>
+                </tr>
+                <tr>
+                  <td><strong>FY 2021-22</strong></td>
+                  <td class="num tabular"><strong>12.86%</strong></td>
+                  <td class="num tabular">2.55%</td>
+                  <td class="num tabular">&#8377;112 Cr</td>
+                </tr>
+                <tr>
+                  <td><strong>FY 2022-23</strong></td>
+                  <td class="num tabular"><strong>13.18%</strong></td>
+                  <td class="num tabular">2.42%</td>
+                  <td class="num tabular">&#8377;185 Cr</td>
+                </tr>
+                <tr>
+                  <td><strong>FY 2023-24</strong></td>
+                  <td class="num tabular"><strong>13.41%</strong></td>
+                  <td class="num tabular">2.31%</td>
+                  <td class="num tabular">&#8377;260 Cr</td>
+                </tr>
+                <tr>
+                  <td><strong>FY 2024-25</strong></td>
+                  <td class="num tabular"><strong>13.92%</strong></td>
+                  <td class="num tabular">2.24%</td>
+                  <td class="num tabular">&#8377;345 Cr</td>
+                </tr>
+                <tr>
+                  <td><strong>FY 2025-26</strong></td>
+                  <td class="num tabular"><strong>14.37%</strong></td>
+                  <td class="num tabular">2.18%</td>
+                  <td class="num tabular">&#8377;245 Cr</td>
+                </tr>
+                <tr>
+                  <td><strong>FY 2026-27 (YTD to Aug '26)</strong></td>
+                  <td class="num tabular"><strong>14.37%</strong></td>
+                  <td class="num tabular">2.14%</td>
+                  <td class="num tabular">&#8377;195 Cr</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="desc-foot">
+            <strong>What this table shows (Period: FY 2020-21 to 31 Aug 2026):</strong> Shows average realized return (net XIRR %), Gross NPA (90+ DPD %), and disbursed amount for each financial year.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Average Realized Return Graph (%)</div>
+          <div class="card-sub">Yearly net realized return across financial years (FY 2020-21 to FY 2026-27 YTD).</div>
+
+          <svg id="fyBarSvg" class="svg-box" viewBox="0 0 440 215" role="img" aria-label="Average realized return bar chart"></svg>
+
+          <div class="desc-foot">
+            <strong>What this graph shows (Period: FY 2020-21 to 31 Aug 2026):</strong> Each bar shows the average realized return (%) for that financial year.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CURRENT PORTFOLIO HEALTH (DPD, Risk Level: Conservative/Moderate/Aggressive, Loan Tenure) -->
+    <section id="health" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Current Portfolio Health, Risk Level &amp; Loan Tenure</h2>
+          <p>Breakdown of the &#8377;812.00 Cr active loan book (AUM) as of 31 August 2026.</p>
+        </div>
+        <span class="period-badge">As of 31 August 2026 (AUM: &#8377;812.00 Cr)</span>
+      </div>
+
+      <div class="g3">
+        <!-- Active DPD Breakdown -->
+        <div class="card">
+          <div class="card-title">Active Book by DPD (Days Past Due)</div>
+          <div class="card-sub">DPD = days past due date. Share of &#8377;812.00 Cr active AUM (sum = 100.00%).</div>
+
+          <div class="mini-row">
+            <div class="mini-box"><span>AUM</span><b class="tabular">&#8377;812.00 Cr</b></div>
+            <div class="mini-box"><span>Gross NPA</span><b class="tabular" style="color:var(--red);">2.14%</b></div>
+            <div class="mini-box"><span>On-Time Rate</span><b class="tabular" style="color:var(--teal);">96.8%</b></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-head"><span>Current (0 DPD: no overdue days)</span><b class="tabular">94.86% (&#8377;770.26 Cr)</b></div>
+            <div class="track"><div class="fill teal" style="width:94.86%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>1 to 30 DPD (1-30 days late)</span><b class="tabular">1.95% (&#8377;15.83 Cr)</b></div>
+            <div class="track"><div class="fill amber" style="width:1.95%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>31 to 90 DPD (31-90 days late)</span><b class="tabular">1.05% (&#8377;8.53 Cr)</b></div>
+            <div class="track"><div class="fill amber" style="width:1.05%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>90+ DPD (Gross NPA: 90+ days late)</span><b class="tabular" style="color:var(--red);">2.14% (&#8377;17.38 Cr)</b></div>
+            <div class="track"><div class="fill red" style="width:2.14%;"></div></div>
+          </div>
+
+          <div class="desc-foot">
+            <strong>What this shows:</strong> Active principal split by DPD bucket as of 31 August 2026. On-time repayment rate (96.8%) is measured for the latest completed month (August 2026).
+          </div>
+        </div>
+
+        <!-- Risk Level: Conservative, Moderate, Aggressive -->
+        <div class="card">
+          <div class="card-title">Current Portfolio by Risk Level</div>
+          <div class="card-sub">Share of &#8377;812.00 Cr active AUM across Conservative, Moderate, and Aggressive (sum = 100%).</div>
+
+          <div class="bar-row">
+            <div class="bar-head"><span>Conservative (APR ~12.2%, lower risk)</span><b class="tabular">46% (&#8377;373.52 Cr)</b></div>
+            <div class="track"><div class="fill teal" style="width:46%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Moderate (APR ~15.4%, balanced risk)</span><b class="tabular">38% (&#8377;308.56 Cr)</b></div>
+            <div class="track"><div class="fill" style="width:38%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Aggressive (APR ~18.8%, higher risk)</span><b class="tabular">16% (&#8377;129.92 Cr)</b></div>
+            <div class="track"><div class="fill amber" style="width:16%;"></div></div>
+          </div>
+
+          <div class="tbl-wrap" style="margin-top:12px;">
+            <table style="min-width:100%;">
+              <thead>
+                <tr>
+                  <th>Risk Level</th>
+                  <th class="num">AUM Share</th>
+                  <th class="num">Principal</th>
+                  <th class="num">Gross NPA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Conservative</strong></td>
+                  <td class="num tabular">46%</td>
+                  <td class="num tabular">&#8377;373.52 Cr</td>
+                  <td class="num tabular">1.35%</td>
+                </tr>
+                <tr>
+                  <td><strong>Moderate</strong></td>
+                  <td class="num tabular">38%</td>
+                  <td class="num tabular">&#8377;308.56 Cr</td>
+                  <td class="num tabular">2.45%</td>
+                </tr>
+                <tr>
+                  <td><strong>Aggressive</strong></td>
+                  <td class="num tabular">16%</td>
+                  <td class="num tabular">&#8377;129.92 Cr</td>
+                  <td class="num tabular">3.75%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="desc-foot">
+            <strong>What this shows (As of 31 Aug 2026):</strong> Active loan book divided into Conservative, Moderate, and Aggressive risk tiers. Higher APR carries higher default risk.
+          </div>
+        </div>
+
+        <!-- Loan Tenure: Up to 3 months, 3 to 6 months, 6 to 9 months, 6 to 12 months -->
+        <div class="card">
+          <div class="card-title">Current Portfolio by Loan Tenure</div>
+          <div class="card-sub">Share of &#8377;812.00 Cr active AUM across loan tenures (sum = 100%).</div>
+
+          <div class="bar-row">
+            <div class="bar-head"><span>Up to 3 months</span><b class="tabular">24% (&#8377;194.88 Cr)</b></div>
+            <div class="track"><div class="fill teal" style="width:24%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>3 to 6 months</span><b class="tabular">33% (&#8377;267.96 Cr)</b></div>
+            <div class="track"><div class="fill" style="width:33%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>6 to 9 months</span><b class="tabular">25% (&#8377;203.00 Cr)</b></div>
+            <div class="track"><div class="fill" style="width:25%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>6 to 12 months</span><b class="tabular">18% (&#8377;146.16 Cr)</b></div>
+            <div class="track"><div class="fill amber" style="width:18%;"></div></div>
+          </div>
+
+          <div class="desc-foot">
+            <strong>What this shows (As of 31 Aug 2026):</strong> Active loan principal across up to 3 months, 3 to 6 months, 6 to 9 months, and 6 to 12 months tenures.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LOAN DISBURSEMENT TREND (Q1' 23 to Q3' 26) & ON-TIME REPAYMENTS TREND -->
+    <section id="disbursement" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Loan Disbursement Trend &amp; On-Time Repayments Trend</h2>
+          <p>Quarter-wise loan disbursements (Q1' 23 to Q3' 26) and monthly on-time repayment trend.</p>
+        </div>
+        <span class="period-badge">Q1' 23 to Q3' 26 &amp; Last 12 Months</span>
+      </div>
+
+      <div class="g2">
+        <div class="card">
+          <div class="card-title">Quarter-Wise Loan Disbursement Trend (&#8377; Cr)</div>
+          <div class="card-sub">From Q1' 23 through Q3' 26 (15 quarters).</div>
+
+          <svg id="qDisburseSvg" class="svg-box" viewBox="0 0 600 215" role="img" aria-label="Quarter-wise loan disbursement chart from Q1 23 to Q3 26"></svg>
+
+          <div class="desc-foot">
+            <strong>What this chart shows (Period: Q1' 23 to Q3' 26):</strong> Each bar shows total loans disbursed (&#8377; Cr) in that quarter across Q1' 23, Q2' 23, Q3' 23, Q4' 23, Q1' 24, Q2' 24, Q3' 24, Q4' 24, Q1' 25, Q2' 25, Q3' 25, Q4' 25, Q1' 26, Q2' 26, and Q3' 26.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">On-Time Repayments Trend (%)</div>
+          <div class="card-sub">Monthly share of due repayments collected on time (Sep 2025 to Aug 2026).</div>
+
+          <svg id="ontimeSvg" class="svg-box" viewBox="0 0 540 215" role="img" aria-label="On-time repayments monthly trend"></svg>
+
+          <div class="desc-foot">
+            <strong>What this chart shows (Period: Last 12 months, Sep 2025 to Aug 2026):</strong> Monthly on-time repayment rate (%), reaching 96.8% in August 2026.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COLLECTION EFFICIENCY TREND & GROSS NPA BY LOAN TYPE -->
+    <section id="collection" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Collection Efficiency Trend &amp; Gross NPA by Loan Type</h2>
+          <p>Collection efficiency across DPD buckets over time and Gross NPA (90+ DPD) by loan type.</p>
+        </div>
+        <span class="period-badge">Last 12 Months &amp; As of 31 Aug 2026</span>
+      </div>
+
+      <div class="g2-wide">
+        <div class="card">
+          <div class="card-title">Collection Efficiency Trend Across DPD Buckets (%)</div>
+          <div class="card-sub">Share of due repayments collected in each bucket across recent quarters (Sep 2025 to Aug 2026).</div>
+
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Collection Bucket<span class="th-sub">DPD timing bucket</span></th>
+                  <th class="num">Sep-Nov '25<span class="th-sub">Q3 FY26</span></th>
+                  <th class="num">Dec '25-Feb '26<span class="th-sub">Q4 FY26</span></th>
+                  <th class="num">Mar-May '26<span class="th-sub">Q1 FY27</span></th>
+                  <th class="num">Jun-Aug '26<span class="th-sub">Latest quarter</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Paid on or within 7 days</strong></td>
+                  <td class="num tabular"><strong>95.4%</strong></td>
+                  <td class="num tabular"><strong>95.8%</strong></td>
+                  <td class="num tabular"><strong>96.2%</strong></td>
+                  <td class="num tabular"><strong>96.8%</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>7 to 30 DPD</strong></td>
+                  <td class="num tabular">2.4%</td>
+                  <td class="num tabular">2.2%</td>
+                  <td class="num tabular">2.0%</td>
+                  <td class="num tabular">1.7%</td>
+                </tr>
+                <tr>
+                  <td><strong>31 to 60 DPD</strong></td>
+                  <td class="num tabular">1.2%</td>
+                  <td class="num tabular">1.1%</td>
+                  <td class="num tabular">1.0%</td>
+                  <td class="num tabular">0.9%</td>
+                </tr>
+                <tr>
+                  <td><strong>61 to 90 DPD</strong></td>
+                  <td class="num tabular">1.0%</td>
+                  <td class="num tabular">0.9%</td>
+                  <td class="num tabular">0.8%</td>
+                  <td class="num tabular">0.6%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="desc-foot">
+            <strong>What this table shows (Period: Sep 2025 to Aug 2026):</strong> Tracks repayment collection across paid on or within 7 days, 7 to 30 DPD, 31 to 60 DPD, and 61 to 90 DPD.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Gross NPA (90+ DPD) by Loan Type</div>
+          <div class="card-sub">Share of loans 90+ days late within each loan type as of 31 August 2026.</div>
+
+          <div class="bar-row">
+            <div class="bar-head"><span>Personal needs</span><b class="tabular">2.05%</b></div>
+            <div class="track"><div class="fill teal" style="width:41%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Business</span><b class="tabular">2.38%</b></div>
+            <div class="track"><div class="fill amber" style="width:47.6%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Education</span><b class="tabular">1.45%</b></div>
+            <div class="track"><div class="fill teal" style="width:29%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Medical</span><b class="tabular">2.10%</b></div>
+            <div class="track"><div class="fill" style="width:42%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Other purposes</span><b class="tabular">2.25%</b></div>
+            <div class="track"><div class="fill amber" style="width:45%;"></div></div>
+          </div>
+
+          <div class="desc-foot">
+            <strong>What this chart shows (As of 31 Aug 2026):</strong> Gross NPA (90+ DPD %) for each loan category.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. WIDE LOAN DISTRIBUTION ACROSS BORROWER SEGMENTS -->
+    <section id="segments" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Wide Loan Distribution Across Borrower Segments</h2>
+          <p>Broad borrower spread across the &#8377;812.00 Cr active AUM supports diversification and lower concentration risk.</p>
+        </div>
+        <span class="period-badge">As of 31 August 2026 (AUM: &#8377;812.00 Cr)</span>
+      </div>
+
+      <div class="card" style="margin-bottom:12px;">
+        <div class="toolbar">
+          <div>
+            <div class="card-title">Interactive Segment View</div>
+            <div class="card-sub">Select a segment to view share of &#8377;812.00 Cr active AUM.</div>
+          </div>
+          <div class="tabs" id="segTabs">
+            <button class="tab active" type="button" data-seg="age">Age Distribution</button>
+            <button class="tab" type="button" data-seg="type">Loan Type</button>
+            <button class="tab" type="button" data-seg="tenure">Loan Tenure</button>
+            <button class="tab" type="button" data-seg="score">Credit Score</button>
+            <button class="tab" type="button" data-seg="geo">Geography</button>
+          </div>
+        </div>
+        <div id="segInteractiveBars"></div>
+        <div class="desc-foot" id="segInteractiveFoot">
+          <strong>What this shows (As of 31 Aug 2026):</strong> Share and rupee value out of &#8377;812.00 Cr active AUM for the selected segment.
+        </div>
+      </div>
+
+      <div class="g3">
+        <div class="card">
+          <div class="card-title">Age Distribution</div>
+          <div class="bar-row"><div class="bar-head"><span>&lt;25</span><b class="tabular">11% (&#8377;89.32 Cr)</b></div><div class="track"><div class="fill" style="width:11%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>25-35</span><b class="tabular">44% (&#8377;357.28 Cr)</b></div><div class="track"><div class="fill teal" style="width:44%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>36-45</span><b class="tabular">27% (&#8377;219.24 Cr)</b></div><div class="track"><div class="fill" style="width:27%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>46-55</span><b class="tabular">12% (&#8377;97.44 Cr)</b></div><div class="track"><div class="fill" style="width:12%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>56+</span><b class="tabular">6% (&#8377;48.72 Cr)</b></div><div class="track"><div class="fill amber" style="width:6%;"></div></div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Loan Type &amp; Loan Tenure</div>
+          <div class="bar-row"><div class="bar-head"><span>Personal needs</span><b class="tabular">42% (&#8377;341.04 Cr)</b></div><div class="track"><div class="fill teal" style="width:42%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Business</span><b class="tabular">31% (&#8377;251.72 Cr)</b></div><div class="track"><div class="fill" style="width:31%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Education</span><b class="tabular">12% (&#8377;97.44 Cr)</b></div><div class="track"><div class="fill" style="width:12%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Medical (8%) &amp; Other purposes (7%)</span><b class="tabular">15% (&#8377;121.80 Cr)</b></div><div class="track"><div class="fill amber" style="width:15%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Tenures: &lt;=3M / 3-6M / 6-9M / 6-12M</span><b class="tabular">24% / 33% / 25% / 18%</b></div><div class="track"><div class="fill" style="width:100%; background:linear-gradient(90deg, var(--teal) 24%, var(--green) 24% 57%, #2f8569 57% 82%, var(--amber) 82%);"></div></div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Credit Score &amp; Geography</div>
+          <div class="bar-row"><div class="bar-head"><span>Credit Score 600-700</span><b class="tabular">14% (&#8377;113.68 Cr)</b></div><div class="track"><div class="fill amber" style="width:14%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Credit Score 701-750</span><b class="tabular">36% (&#8377;292.32 Cr)</b></div><div class="track"><div class="fill" style="width:36%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Credit Score 750-800</span><b class="tabular">33% (&#8377;267.96 Cr)</b></div><div class="track"><div class="fill teal" style="width:33%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Credit Score 800+</span><b class="tabular">17% (&#8377;138.04 Cr)</b></div><div class="track"><div class="fill teal" style="width:17%;"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Tier 1 / Tier 2 / Tier 3 Cities</span><b class="tabular">48% / 33% / 19%</b></div><div class="track"><div class="fill" style="width:100%; background:linear-gradient(90deg, var(--teal) 48%, var(--green) 48% 81%, var(--amber) 81%);"></div></div></div>
+        </div>
+      </div>
+
+      <div class="desc-foot">
+        <strong>What these segments show (As of 31 Aug 2026):</strong> Active loan principal (&#8377;812.00 Cr) is spread across borrower ages (&lt;25, 25-35, 36-45, 46-55, 56+), loan types (Personal needs, Business, Education, Medical, Other purposes), tenures (Up to 3 months, 3 to 6 months, 6 to 9 months, 6 to 12 months), credit scores (600-700, 701-750, 750-800, 800+), and cities (Tier 1, Tier 2, Tier 3).
+      </div>
+    </section>
+
+    <!-- 8. ASSOCIATED RISKS & MITIGATION MECHANISM + FACTSHEETS + FAQ + DISCLAIMER + CONTACT -->
+    <section id="risks" class="sec">
+      <div class="sec-head">
+        <div>
+          <h2>Associated Risks &amp; Mitigation Mechanism</h2>
+          <p>Key risks in P2P lending and the safeguards applied.</p>
+        </div>
+        <span class="period-badge">Risk &amp; Governance</span>
+      </div>
+
+      <div class="card">
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:18%;">Risk</th>
+                <th style="width:34%;">Associated Risk</th>
+                <th style="width:48%;">Mitigation Mechanism</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Counter-Party Risk</strong></td>
+                <td>Funds mis-utilization by P2P Lending Platform</td>
+                <td>Monthly Risk Management Committee for Risk surveillance and Risk Adoption</td>
+              </tr>
+              <tr>
+                <td><strong>Fraud Risk</strong></td>
+                <td>Fraudulent borrowers taking big loans and defaulting on repayments</td>
+                <td>"Our strong KYC and credit checks rejects the application of any fraudulent borrowers, also the maximum loan amount can be only 1 Lacs only, at Per Annum we prefer smaller loans with Average ticket of less than Rs.25,000/-"</td>
+              </tr>
+              <tr>
+                <td><strong>Credit Risk</strong></td>
+                <td>Loss due to borrowers defaulting on repayments</td>
+                <td>"All loans go through high level of credit checks limiting the defaults. Hyper diversification allows you to easily absorb the credit losses as Interest paid by other loans is enough to earn good return on overall capital."</td>
+              </tr>
+              <tr>
+                <td><strong>Concentration Risk</strong></td>
+                <td>Borrower defaulting with high loan amount</td>
+                <td>Portfolio is highly diversified with exposure per borrower from Rs 100 to Rs 500.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="desc-foot">
+          <strong>What this table shows:</strong> Key P2P risks and mitigation steps. Controls help manage risk but cannot eliminate defaults or return variation.
+        </div>
+      </div>
+
+      <!-- Factsheets Download CTA -->
+      <div class="fs-strip">
+        <div>
+          <h3>Download Factsheets for All Financial Years</h3>
+          <p>Visit the Per Annum Factsheets page to view and download factsheets across financial years.</p>
+        </div>
+        <a class="btn btn-lime" href="https://www.perannum.money/edge/factSheets" target="_blank" rel="noopener noreferrer">
+          Download Factsheets
+        </a>
+      </div>
+
+      <!-- Understanding P2P Performance (Q&A) -->
+      <div class="card" style="margin-top:14px;">
+        <div class="card-title" style="margin-bottom:8px;">Understanding P2P Performance</div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" type="button">
+              <span>What do XIRR, APR, DPD, and Gross NPA mean in simple words?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-a">
+              <strong>XIRR / APR</strong> is the yearly return or interest rate. <strong>DPD (Days Past Due)</strong> is how many days a repayment is overdue. <strong>Gross NPA</strong> is the share of active loans 90+ days overdue (90+ DPD).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>What time period is used for the On-Time Repayment rate?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-a">
+              The 96.8% on-time repayment rate reflects the latest completed month (August 2026), while the trend chart shows monthly on-time repayment across the last 12 months (Sep 2025 to Aug 2026).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Are returns or principal guaranteed on Per Annum P2P?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-a">
+              No. Returns are not guaranteed, and Per Annum, Lendbox, and the RBI do not guarantee returns, repayment of principal, or loan performance.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="disc-box">
+        <h3>Disclaimer</h3>
+        <p>
+          P2P lending transactions on Per Annum are facilitated through an RBI-registered NBFC-P2P. Per Annum, Lendbox, and the Reserve Bank of India (RBI) do not guarantee any returns, repayment of principal, or performance of any loan. Returns are subject to the performance of the underlying loan portfolio and may vary.
+        </p>
+        <p>
+          The statistics, figures, and performance metrics presented in this document are derived from system-generated data and are provided for illustrative and informational purposes only. While reasonable efforts are made to ensure accuracy, Per Annum does not warrant the completeness or accuracy of the information. Investors should conduct their own research, assessment, and due diligence before making any lending decisions through a P2P lending platform.
+        </p>
+      </div>
+
+      <!-- Reach Us -->
+      <div class="reach-box">
+        Reach us at: Perannum.money &nbsp;|&nbsp; <a href="mailto:support@perannum.money">support@perannum.money</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="brand"><span class="brand-dot"></span>Per Annum</div>
+        <p style="max-width:300px; margin-top:6px;">P2P lending portfolio performance view. Returns and principal are not guaranteed.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>Sections</h4>
+          <a href="#top">Till-Date Overview</a>
+          <a href="#returns">Return Performance</a>
+          <a href="#fy-returns">FY Returns</a>
+          <a href="#health">Portfolio Health</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="https://www.perannum.money/edge/factSheets" target="_blank" rel="noopener noreferrer">Factsheets</a>
+          <a href="#disbursement">Disbursement Trend</a>
+          <a href="#segments">Borrower Segments</a>
+          <a href="#risks">Risks &amp; Disclaimer</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:support@perannum.money">support@perannum.money</a>
+          <a href="#top">Perannum.money</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Rapid Count-Up Animation from 0 to Final Till-Date Numbers on First Screen
+    function formatNum(num, decimals) {
+      const fixed = Number(num).toFixed(decimals);
+      const parts = fixed.split(".");
+      const intFormatted = Number(parts[0]).toLocaleString("en-IN");
+      return decimals > 0 ? `${intFormatted}.${parts[1]}` : intFormatted;
+    }
+
+    function animateTillDateKpis() {
+      const targets = document.querySelectorAll(".kpi-value[data-target]");
+      const duration = 950;
+      const t0 = performance.now();
+
+      function step(now) {
+        const p = Math.min((now - t0) / duration, 1);
+        const ease = 1 - Math.pow(1 - p, 3);
+
+        targets.forEach((el) => {
+          const target = Number(el.dataset.target);
+          const decimals = Number(el.dataset.decimals || 0);
+          const prefix = el.dataset.prefix || "";
+          const suffix = el.dataset.suffix || "";
+          el.textContent = `${prefix}${formatNum(target * ease, decimals)}${suffix}`;
+        });
+
+        if (p < 1) {
+          requestAnimationFrame(step);
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    // 2. Return Performance Line Chart (Last 12 months, FY 2025-26, Last 3 financial years)
+    const retSeries = {
+      "12m": {
+        val: "14.37%",
+        sub: "Average Net XIRR (yearly return after fees & defaults) | Period: Last 12 months (Sep 2025 to Aug 2026)",
+        badge: "Period: Last 12 months (Sep 2025 to Aug 2026)",
+        foot: "<strong>What this chart shows (Period: Last 12 months, Sep 2025 to Aug 2026):</strong> Monthly net return rate (XIRR %) after fees and credit losses compared with gross borrower rate.",
+        labels: ["Sep '25", "Oct '25", "Nov '25", "Dec '25", "Jan '26", "Feb '26", "Mar '26", "Apr '26", "May '26", "Jun '26", "Jul '26", "Aug '26"],
+        net: [13.95, 14.02, 14.10, 14.18, 14.22, 14.25, 14.30, 14.34, 14.31, 14.36, 14.39, 14.37],
+        gross: [18.10, 18.15, 18.20, 18.25, 18.25, 18.30, 18.35, 18.40, 18.35, 18.40, 18.42, 18.40]
+      },
+      "fy2526": {
+        val: "14.37%",
+        sub: "Average Net XIRR (yearly return after fees & defaults) | Period: FY 2025-26 (Apr 2025 to Mar 2026)",
+        badge: "Period: FY 2025-26 (Apr 2025 to Mar 2026)",
+        foot: "<strong>What this chart shows (Period: FY 2025-26, Apr 2025 to Mar 2026):</strong> Monthly net return rate (XIRR %) across Financial Year 2025-26.",
+        labels: ["Apr '25", "May '25", "Jun '25", "Jul '25", "Aug '25", "Sep '25", "Oct '25", "Nov '25", "Dec '25", "Jan '26", "Feb '26", "Mar '26"],
+        net: [13.75, 13.80, 13.86, 13.90, 13.94, 13.95, 14.02, 14.10, 14.18, 14.22, 14.25, 14.30],
+        gross: [17.90, 17.95, 18.00, 18.05, 18.05, 18.10, 18.15, 18.20, 18.25, 18.25, 18.30, 18.35]
+      },
+      "3fy": {
+        val: "13.90%",
+        sub: "Average Net XIRR across Last 3 Financial Years | Period: FY 2023-24, FY 2024-25, FY 2025-26",
+        badge: "Period: Last 3 financial years (FY 2023-24 to FY 2025-26)",
+        foot: "<strong>What this chart shows (Period: Last 3 financial years, FY 2023-24 to FY 2025-26):</strong> Net return progression across FY 2023-24 (13.41%), FY 2024-25 (13.92%), and FY 2025-26 (14.37%).",
+        labels: ["FY 2023-24", "FY 2024-25", "FY 2025-26"],
+        net: [13.41, 13.92, 14.37],
+        gross: [17.65, 17.95, 18.30]
+      }
+    };
+
+    function drawReturnChart(mode) {
+      const cfg = retSeries[mode] || retSeries["12m"];
+      document.getElementById("retVal").textContent = cfg.val;
+      document.getElementById("retSub").textContent = cfg.sub;
+      document.getElementById("retBadge").textContent = cfg.badge;
+      document.getElementById("retFoot").innerHTML = cfg.foot;
+
+      const svg = document.getElementById("returnSvg");
+      const W = 960, H = 215, padL = 48, padR = 24, padT = 22, padB = 30;
+      const pw = W - padL - padR, ph = H - padT - padB;
+      const minY = 10, maxY = 20;
+
+      const xAt = (i) => cfg.labels.length === 1 ? padL + pw / 2 : padL + (i / (cfg.labels.length - 1)) * pw;
+      const yAt = (v) => padT + ((maxY - v) / (maxY - minY)) * ph;
+
+      let out = "";
+      [10, 12.5, 15, 17.5, 20].forEach((g) => {
+        const y = yAt(g);
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e5ebe7" stroke-dasharray="3 3" />`;
+        out += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="#64748b">${g.toFixed(1)}%</text>`;
+      });
+
+      const grossPoly = cfg.gross.map((v, i) => `${xAt(i)},${yAt(v)}`).join(" ");
+      out += `<polyline fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" points="${grossPoly}" />`;
+
+      const netPoly = cfg.net.map((v, i) => `${xAt(i)},${yAt(v)}`).join(" ");
+      const areaPoly = `${xAt(0)},${padT + ph} ${netPoly} ${xAt(cfg.net.length - 1)},${padT + ph}`;
+      out += `<polygon fill="rgba(18, 61, 43, 0.10)" points="${areaPoly}" />`;
+      out += `<polyline fill="none" stroke="#123d2b" stroke-width="3" points="${netPoly}" />`;
+
+      cfg.net.forEach((v, i) => {
+        const x = xAt(i), y = yAt(v);
+        out += `<circle cx="${x}" cy="${y}" r="4.5" fill="#123d2b" />`;
+        out += `<text x="${x}" y="${y - 8}" text-anchor="middle" font-size="10" font-weight="700" fill="#123d2b">${v.toFixed(2)}%</text>`;
+        out += `<text x="${x}" y="${H - 9}" text-anchor="middle" font-size="10" fill="#475569">${cfg.labels[i]}</text>`;
+      });
+
+      svg.innerHTML = out;
+    }
+
+    // 3. Financial Year Bar Chart (FY 2020-21 to FY 2026-27 YTD)
+    function drawFyBars() {
+      const rows = [
+        { yr: "FY 20-21", v: 12.51 },
+        { yr: "FY 21-22", v: 12.86 },
+        { yr: "FY 22-23", v: 13.18 },
+        { yr: "FY 23-24", v: 13.41 },
+        { yr: "FY 24-25", v: 13.92 },
+        { yr: "FY 25-26", v: 14.37 },
+        { yr: "FY 26-27 YTD", v: 14.37 }
+      ];
+      const svg = document.getElementById("fyBarSvg");
+      const W = 440, H = 215, padL = 42, padR = 12, padT = 22, padB = 30;
+      const pw = W - padL - padR, ph = H - padT - padB;
+      const maxV = 16;
+      const step = pw / rows.length;
+      const bw = step * 0.56;
+
+      let out = "";
+      [0, 5, 10, 15].forEach((t) => {
+        const y = padT + (1 - t / maxV) * ph;
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e5ebe7" />`;
+        out += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="10" fill="#64748b">${t}%</text>`;
+      });
+
+      rows.forEach((d, i) => {
+        const h = (d.v / maxV) * ph;
+        const x = padL + i * step + (step - bw) / 2;
+        const y = padT + ph - h;
+        out += `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="4" fill="#123d2b" />`;
+        out += `<text x="${x + bw / 2}" y="${y - 5}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#123d2b">${d.v.toFixed(2)}%</text>`;
+        out += `<text x="${x + bw / 2}" y="${H - 9}" text-anchor="middle" font-size="8.8" fill="#475569">${d.yr}</text>`;
+      });
+
+      svg.innerHTML = out;
+    }
+
+    // 4. Quarter-Wise Loan Disbursement Chart (Q1' 23 to Q3' 26)
+    function drawQuarterDisbursement() {
+      const qData = [
+        { q: "Q1' 23", v: 54 }, { q: "Q2' 23", v: 62 }, { q: "Q3' 23", v: 69 }, { q: "Q4' 23", v: 75 },
+        { q: "Q1' 24", v: 78 }, { q: "Q2' 24", v: 84 }, { q: "Q3' 24", v: 91 }, { q: "Q4' 24", v: 92 },
+        { q: "Q1' 25", v: 64 }, { q: "Q2' 25", v: 62 }, { q: "Q3' 25", v: 60 }, { q: "Q4' 25", v: 59 },
+        { q: "Q1' 26", v: 63 }, { q: "Q2' 26", v: 65 }, { q: "Q3' 26", v: 68 }
+      ];
+
+      const svg = document.getElementById("qDisburseSvg");
+      const W = 600, H = 215, padL = 42, padR = 12, padT = 22, padB = 30;
+      const pw = W - padL - padR, ph = H - padT - padB;
+      const maxV = 100;
+      const step = pw / qData.length;
+      const bw = step * 0.62;
+
+      let out = "";
+      [0, 25, 50, 75, 100].forEach((t) => {
+        const y = padT + (1 - t / maxV) * ph;
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e5ebe7" />`;
+        out += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="9.5" fill="#64748b">&#8377;${t}</text>`;
+      });
+
+      qData.forEach((d, i) => {
+        const h = (d.v / maxV) * ph;
+        const x = padL + i * step + (step - bw) / 2;
+        const y = padT + ph - h;
+        out += `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="#1c6b52" />`;
+        out += `<text x="${x + bw / 2}" y="${y - 4}" text-anchor="middle" font-size="8.5" font-weight="700" fill="#123d2b">${d.v}</text>`;
+        out += `<text x="${x + bw / 2}" y="${H - 9}" text-anchor="middle" font-size="8.2" fill="#475569">${d.q}</text>`;
+      });
+
+      svg.innerHTML = out;
+    }
+
+    // 5. On-Time Repayments Monthly Trend Chart (Last 12 Months)
+    function drawOntimeTrend() {
+      const months = ["Sep", "Oct", "Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"];
+      const vals = [95.1, 95.4, 95.6, 95.7, 95.9, 96.0, 96.1, 96.3, 96.2, 96.5, 96.7, 96.8];
+
+      const svg = document.getElementById("ontimeSvg");
+      const W = 540, H = 215, padL = 44, padR = 14, padT = 22, padB = 30;
+      const pw = W - padL - padR, ph = H - padT - padB;
+      const minY = 92, maxY = 100;
+
+      const xAt = (i) => padL + (i / (months.length - 1)) * pw;
+      const yAt = (v) => padT + ((maxY - v) / (maxY - minY)) * ph;
+
+      let out = "";
+      [92, 94, 96, 98, 100].forEach((t) => {
+        const y = yAt(t);
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e5ebe7" stroke-dasharray="3 3" />`;
+        out += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="9.5" fill="#64748b">${t}%</text>`;
+      });
+
+      const pts = vals.map((v, i) => `${xAt(i)},${yAt(v)}`).join(" ");
+      out += `<polyline fill="none" stroke="#123d2b" stroke-width="2.75" points="${pts}" />`;
+
+      vals.forEach((v, i) => {
+        const x = xAt(i), y = yAt(v);
+        out += `<circle cx="${x}" cy="${y}" r="4" fill="#1c6b52" />`;
+        if (i % 2 === 1 || i === vals.length - 1) {
+          out += `<text x="${x}" y="${y - 7}" text-anchor="middle" font-size="9" font-weight="700" fill="#123d2b">${v.toFixed(1)}%</text>`;
+        }
+        out += `<text x="${x}" y="${H - 9}" text-anchor="middle" font-size="9.5" fill="#475569">${months[i]}</text>`;
+      });
+
+      svg.innerHTML = out;
+    }
+
+    // 6. Interactive Segment View (Base: ₹812.00 Cr Active AUM as of 31 Aug 2026)
+    const AUM = 812;
+    const segData = {
+      age: {
+        foot: "<strong>What this shows (As of 31 Aug 2026):</strong> Age distribution across &#8377;812.00 Cr active AUM (11 + 44 + 27 + 12 + 6 = 100%).",
+        rows: [
+          { lbl: "<25", pct: 11, cls: "" },
+          { lbl: "25-35", pct: 44, cls: "teal" },
+          { lbl: "36-45", pct: 27, cls: "" },
+          { lbl: "46-55", pct: 12, cls: "" },
+          { lbl: "56+", pct: 6, cls: "amber" }
+        ]
+      },
+      type: {
+        foot: "<strong>What this shows (As of 31 Aug 2026):</strong> Loan Type distribution across &#8377;812.00 Cr active AUM (42 + 31 + 12 + 8 + 7 = 100%).",
+        rows: [
+          { lbl: "Personal needs", pct: 42, cls: "teal" },
+          { lbl: "Business", pct: 31, cls: "" },
+          { lbl: "Education", pct: 12, cls: "" },
+          { lbl: "Medical", pct: 8, cls: "" },
+          { lbl: "Other purposes", pct: 7, cls: "amber" }
+        ]
+      },
+      tenure: {
+        foot: "<strong>What this shows (As of 31 Aug 2026):</strong> Loan Tenure distribution across &#8377;812.00 Cr active AUM (24 + 33 + 25 + 18 = 100%).",
+        rows: [
+          { lbl: "Up to 3 months", pct: 24, cls: "teal" },
+          { lbl: "3 to 6 months", pct: 33, cls: "" },
+          { lbl: "6 to 9 months", pct: 25, cls: "" },
+          { lbl: "6 to 12 months", pct: 18, cls: "amber" }
+        ]
+      },
+      score: {
+        foot: "<strong>What this shows (As of 31 Aug 2026):</strong> Credit Score distribution across &#8377;812.00 Cr active AUM (14 + 36 + 33 + 17 = 100%).",
+        rows: [
+          { lbl: "600-700", pct: 14, cls: "amber" },
+          { lbl: "701-750", pct: 36, cls: "" },
+          { lbl: "750-800", pct: 33, cls: "teal" },
+          { lbl: "800+", pct: 17, cls: "teal" }
+        ]
+      },
+      geo: {
+        foot: "<strong>What this shows (As of 31 Aug 2026):</strong> Geography distribution across &#8377;812.00 Cr active AUM (48 + 33 + 19 = 100%).",
+        rows: [
+          { lbl: "Tier 1 Cities", pct: 48, cls: "teal" },
+          { lbl: "Tier 2 Cities", pct: 33, cls: "" },
+          { lbl: "Tier 3 Cities", pct: 19, cls: "amber" }
+        ]
+      }
+    };
+
+    function renderSegment(key) {
+      const cfg = segData[key] || segData.age;
+      const target = document.getElementById("segInteractiveBars");
+      document.getElementById("segInteractiveFoot").innerHTML = cfg.foot;
+
+      target.innerHTML = cfg.rows.map((r) => {
+        const amt = ((AUM * r.pct) / 100).toFixed(2);
+        return `
+          <div class="bar-row">
+            <div class="bar-head">
+              <span>${r.lbl}</span>
+              <b class="tabular">${r.pct}% (&#8377;${amt} Cr)</b>
+            </div>
+            <div class="track"><div class="fill ${r.cls}" style="width:${r.pct}%;"></div></div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Event bindings
+    document.querySelectorAll(".tab[data-rperiod]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab[data-rperiod]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        drawReturnChart(btn.dataset.rperiod);
+      });
+    });
+
+    document.querySelectorAll("#segTabs .tab[data-seg]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#segTabs .tab[data-seg]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderSegment(btn.dataset.seg);
+      });
+    });
+
+    document.querySelectorAll(".faq-q").forEach((q) => {
+      q.addEventListener("click", () => {
+        q.parentElement.classList.toggle("open");
+      });
+    });
+
+    const menuBtn = document.querySelector(".mobile-menu");
+    const navLinks = document.querySelector(".navlinks");
+    if (menuBtn && navLinks) {
+      menuBtn.addEventListener("click", () => {
+        const open = navLinks.style.display === "flex";
+        navLinks.style.display = open ? "none" : "flex";
+        if (!open) {
+          navLinks.style.position = "absolute";
+          navLinks.style.left = "14px";
+          navLinks.style.right = "14px";
+          navLinks.style.top = "64px";
+          navLinks.style.background = "#ffffff";
+          navLinks.style.padding = "12px 14px";
+          navLinks.style.border = "1px solid var(--line)";
+          navLinks.style.borderRadius = "12px";
+          navLinks.style.flexDirection = "column";
+          navLinks.style.alignItems = "flex-start";
+          navLinks.style.boxShadow = "var(--shadow)";
+        }
+      });
+    }
+
+    // Initialize all visuals
+    animateTillDateKpis();
+    drawReturnChart("12m");
+    drawFyBars();
+    drawQuarterDisbursement();
+    drawOntimeTrend();
+    renderSegment("age");
+  </script>
+</body>
+</html>
